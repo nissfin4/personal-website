@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header dan navigasi */
+header {
+  background: #9370DB;  
+  color: #fff;
+  padding: 1rem;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Bagian section */
+section {
+  padding: 2rem;
+}
+
+section:nth-child(even) {
+  background: #f4f4f4;
+}
+
+/* Portfolio grid */
+.gallery {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.gallery .item {
+  flex: 1 1 30%;
+  background:#ddd;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #9370DB;  
+  color: #fff;
+}
+
+/* Foto Profil */
+.profile-pic {
+  display: block;
+  margin: 0 auto 1rem; 
+  width: 180px;
+  height: 180px;
+  object-fit: cover; 
+  border: 3px solid #9370DB; 
+  border-radius: 8px; 
+}
